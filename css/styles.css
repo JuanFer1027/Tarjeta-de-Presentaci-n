@@ -1,0 +1,124 @@
+body {
+    background: paleturquoise;
+}
+
+.tarjeta {
+    display: flex;
+    gap: 20px;
+    max-width: 800px;
+    margin: 100px auto;
+    padding: 70px;
+    background: #ffffff;
+    border-radius: 25px;
+    box-shadow: 20px 15px
+    rgb(0 0 0 / 0.1);
+    border: 1px solid #e5eaf0;
+}
+
+.col-foto img {
+    width: 200px;
+    height: 350px;
+    border-radius: 20px 40px 20px 40px;
+    object-fit: cover;
+    box-shadow: 0 10px 15px;
+}
+
+.col-info {
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    gap: 15px;
+}
+
+h1,h3,p {
+    text-align: center;
+}
+
+h1 {
+    color: #263d68;
+    font-size: 30px;
+    margin-bottom: 15px;
+}
+
+.perfil {
+    background-color: #dceaff;
+    padding: 20px;
+    border-radius: 10px;
+    color: #263d68;
+}
+
+h3 {
+    color: #263d68;
+    font-size: 22px;
+    margin-bottom: 5px;
+    transition: 0.5s;
+}
+
+h3:hover {
+    background-color: rgb(3, 71, 81);
+    color: rgb(23, 225, 225);
+    border-radius: 50px;
+    cursor: pointer;
+}
+
+.tecnologias {
+    display: flex;
+    gap: 20px;
+    list-style: none;
+    justify-content: center;
+    padding: 0;
+}
+
+.tecnologias li {
+    background-color: rgb(23, 225, 225);
+    color: white;
+    padding: 10px 20px;
+    border-radius: 20px;
+    cursor: pointer;
+    transition: 0.5s;
+}
+
+.tecnologias li:hover {
+    background: rgb(3, 71, 81);
+    color: rgb(23, 225, 225);
+}
+
+.GitHub a {
+    text-decoration: none;
+    color: white;
+}
+
+.GitHub a:hover {
+    color: white;
+    color: rgb(23, 225, 225);
+}
+
+.Instagram {
+    background-color: rgb(23, 225, 225);
+    color: white;
+    text-align: center;
+    padding: 10px 20px;
+    border-radius: 20px;
+    cursor: pointer;
+    transition: 0.5s;
+}
+
+.Instagram a {
+    color: white;
+    text-decoration: none;
+}
+
+.Instagram:hover {
+    background-color: #263d68;
+    transform: scale(1.03);
+}
+
+@media (max-width: 600px) {
+    .tarjeta {
+        flex-direction: column;
+        align-items: center;
+        padding: 30px;
+        margin: 20px;
+        gap: 25px;
+    }
+}
